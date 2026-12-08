@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+</head>
+<body class="bg-stone-200 text-stone-800">
+    <header class="sticky top-0 bg-stone-800 text-stone-100 px-4 py-4">
+        <nav class="flex flex-wrap justify-between items-center gap-3">
+            <a href="#" class="text-xl font-bold text-teal-300">My business</a>
+            <ul class = "flex gap-6 text-sm font-medium">
+                <li><a href ="#paintings" class="hover:text-teal-300">Painting</a></li>
+                <li><a href ="#hours" class="hover:text-teal-300">Sculpture</a></li>
+                <li><a href ="#location" class="hover:text-teal-300">Contact</a></li>
+                <li><a href ="#Chatbot" class="bg-teal-600 px-3 py-1 rounded-md hover:bg-teal-500">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero Section -->
+
+        <section class="bg-stone-800 text-stone-100 py-20 px-4">
+            <div class="text-center">
+                <p class="text-teal-300"> Original Paintings and Classes</p>
+                <h1 class="text-4xl md:text-5xl font-bold">Welcome to My Business</h1>
+                <p class="text-stone-300 mb-8">We offer the best services in town. Explore our offerings and get in touch!</p>
+                <a href="#paintings" class="bg-teal-600 px-6 py-3 rounded-md text-white hover:bg-teal-500">Explore Now</a>
+            </div>
+    
+
+        </section>
+
+        <!-- Paintings Section -->
+         <section id="paintings">
+            <h2 class="text-3xl">Original Paintings</h2>
+            <p class="text-stone-600 mt-2 mb-8">Discover our collection of original paintings and sculptures.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+            <!--- Card 1 --->
+            <article class="bg-white rounded-xl shadow-md border border-stone-300 p-4">
+                <img src="images/" 
+                alt="Painting: Snowy Owl and the falls" class="w-full rounded-lg object-cover"
+                />
+           
+           
+                <p class="text-sm font-bold text-teal-700">large</p>
+                <h3></h3>
+                <p class="text-stone-600">This is a description of the painting. It captures the essence of nature and wildlife.</p>
+                <pclass="text-sm text-stone-500">Price: $200</p>
+
+            </article>
+
+
+            </div>
+         </section>
+
+          <!--- HOurs and location --->
+         
+         <section id="hours">
+       
+
+            <div class="mx-auto grid grid-cols-1 md:grid-cols-2 md:grid-cols-2 gap-10">
+                <!--- Card 1 --->
+                <article id="hours" class="bg-white rounded-xl shadow-md border border-stone-300 p-4">
+               <ul>
+                    <li>Monday: <strong>9am - 5pm</strong></ul>
+                    <li>Tuesday: <strong>9am - 5pm</strong></li>
+                    <li>Wednesday: <strong>9am - 5pm</strong></li>
+                    <li>Thursday: <strong>9am - 5pm</strong></li>
+                    <li>Friday: <strong>9am - 5pm</strong></li>
+                    <li>Saturday: <strong>10am - 4pm</strong></li>
+                    <li>Sunday: <strong>Closed</strong></li>
+               </ul>
+                  
+                </article>
+            </div>
+            </section>
+       
+            <section id="chat" class="py-16 px-4">
+                <div class="bg-white rounded-2xl shadow-lg border border-stone-200">
+                    <div class="bg-stone-900 text-stone-200 px-6 py-4">
+                        <h2 class="text-lg font-bold text-teal-300">About Us</h2>
+                        <p class="text-sm text-stone-400">ask us anything</p>
+
+                    </div>
+
+                    <div class="p-6">
+                       <div id="messages"></div>
+                       <div id="status"></div>
+                        
+                       <div class="flex gap-3">
+                        <input type="text"
+                        id="question"
+                        placeholder="Type your message..."      
+                        class="flex-1 rounded-lg border border-stone-300 px-3 py-2.5 text-sm"
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </section>
+       
+        </main>
+    </body>
+</html>
