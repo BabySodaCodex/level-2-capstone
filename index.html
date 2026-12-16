@@ -1,148 +1,295 @@
+
 <!doctype html>
 <html lang="en" class="scroll-smooth scroll-pt-24">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tony's Art Studio</title>
-    <!-- Tailwind CSS loaded from a CDN -->
+
+    <title>Dreamy Dessert Shop</title>
+
+  
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+
+    <!-- Darkmode/Challenge G -->
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+    </style>
+
+    <link rel="stylesheet" href="styles.css">
   </head>
-  <body class="bg-stone-200 text-stone-800">
-    
-    <!-- Sticky header with site name and navigation links -->
-    <header class="sticky top-0 bg-stone-700 text-stone-100 px-4 py-4">
+
+  <body class="bg-stone-200 text-stone-800 dark:bg-stone-950 dark:text-stone-100 transition-colors duration-300">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 bg-stone-700 text-stone-100 dark:bg-stone-950 px-4 py-4 transition-colors duration-300">
+
       <nav class="flex flex-wrap justify-between items-center gap-3">
-        <a href="#" class="text-xl font-bold text-pink-300"
-          >Dreamy Dessert Shop</a
+
+        <a href="#" class="text-xl font-bold text-pink-300">
+          Dreamy Dessert Shop
+        </a>
+
+        <!-- Dark Mode/Challenge G -->
+        <button
+          id="theme-btn"
+          type="button"
+          class="bg-pink-400 text-stone-900 px-4 py-2 rounded-lg font-medium hover:bg-pink-300 transition"
         >
-        <ul class="flex gap-6 text-sm font-medium">
+          Dark Mode
+        </button>
+
+        <!-- NAVIGATION -->
+        <ul class="flex flex-wrap gap-6 text-sm font-medium">
+
           <li>
-            <a href="#desserts" class="hover:text-teal-300">Desserts</a>
+            <a href="#desserts" class="hover:text-teal-300">
+              Desserts
+            </a>
           </li>
-          <li><a href="#hours" class="hover:text-pink-300">Hours</a></li>
-          <li><a href="#location" class="hover:text-pink-300">Location</a></li>
+
+          <li>
+            <a href="#hours" class="hover:text-pink-300">
+              Hours
+            </a>
+          </li>
+
+          <li>
+            <a href="#location" class="hover:text-pink-300">
+              Location
+            </a>
+          </li>
+
           <li>
             <a
               href="#chat"
-              class="bg-pink-400 px-4 py-1 rounded-md hover:bg-pink-100"
-              >Ask Us</a
+              class="bg-pink-400 text-stone-900 px-4 py-1 rounded-md hover:bg-pink-200"
             >
+              Ask Us
+            </a>
           </li>
+
         </ul>
       </nav>
     </header>
+
     <main>
-      <!-- Hero Section -->
-      <section class="bg-stone-800 text-stone-100 py-20 px-4">
+
+      <!-- HERO SECTION -->
+      <section class="bg-stone-800 text-stone-100 dark:bg-black py-20 px-4 transition-colors duration-300">
+
         <div class="text-center">
+
           <p class="text-pink-400 uppercase">
             Dreamy Desserts made daily in shop
           </p>
+
           <h1 class="text-4xl md:text-5xl mb-8">
             What is your Dream?
           </h1>
+
           <p class="text-stone-300 mb-10">
             Hand-crafted premium Desserts.
           </p>
+
           <a
             href="#desserts"
-            class="bg-pink-400 px-6 py-3 rounded-md hover:bg-pink-500"
-            >Choose your Dream</a
+            class="bg-pink-400 text-stone-900 px-6 py-3 rounded-md hover:bg-pink-500"
           >
+            Choose your Dream
+          </a>
+
         </div>
       </section>
 
-      <!-- Painting section - w/4 cards -->
-      <section id="desserts" class="mx-auto max-w-6xl py-16 px-4">
-        <h2 class="text-3xl">Dreamy Desserts</h2>
-        <p class="text-stone-600 mt-2 mb-8">
-         Heavenly desserts crafted in our shop daily. 
+      <!-- DESSERT SECTION -->
+      <section
+        id="desserts"
+        class="mx-auto max-w-6xl py-16 px-4"
+      >
+
+        <h2 class="text-3xl font-bold">
+          Dreamy Desserts
+        </h2>
+
+        <p class="text-stone-600 dark:text-stone-400 mt-2 mb-8">
+          Heavenly desserts crafted in our shop daily.
         </p>
 
+        <!-- Products are added through JavaScript -->
         <div
           id="product-grid"
           class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
         ></div>
+
       </section>
 
-      <!-- Hours & location -->
-      <section class="bg-stone-300 py-16 px-4">
-        <div class="mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
-          <!-- Hours -->
-          <article id="hours" class="bg-white p-8 rounded-xl shadow-lg">
-            <h2 class="text-2xl font-bold text-stone-900 mb-4">Studio Hours</h2>
-            <ul>
-              <li>Monday to Friday: <strong>7:00 AM to 4:00 PM</strong></li>  
-              <li>Sunday <strong>Closed</strong></li>
+      <!-- Hours and Location-->
+      <section class="bg-stone-300 dark:bg-stone-900 py-16 px-4 transition-colors duration-300">
+
+        <div class="mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-10">
+
+          <!-- HOURS -->
+          <article
+            id="hours"
+            class="bg-white dark:bg-stone-800 p-8 rounded-xl shadow-lg transition-colors duration-300"
+          >
+
+            <h2 class="text-2xl font-bold text-stone-900 dark:text-pink-300 mb-4">
+              Studio Hours
+            </h2>
+
+            <ul class="text-stone-700 dark:text-stone-200 space-y-2">
+
+              <li>
+                Monday to Friday:
+                <strong>7:00 AM to 4:00 PM</strong>
+              </li>
+
+              <li>
+                Sunday <strong>Closed</strong>
+              </li>
+
             </ul>
+
           </article>
 
-          <!-- Location -->
-          <article id="location" class="bg-white p-8 rounded-xl shadow-lg">
-            <h2 class="text-2xl font-bold text-stone-900 mb-4">Visit US</h2>
-            <p class="font-medium">14 Valentine rd</p>
-            <p class="mb-4">Shreveport, LA 71109</p>
-            <p class="text-sm"><strong>Phone:</strong> (318) 222-4444</p>
-            <p class="text-sm mt-1">
-              <strong>Pickup:</strong> free at the studio. Shipping in the U.S.
-              can be set up after you buy.
+          <!-- LOCATION -->
+          <article
+            id="location"
+            class="bg-white dark:bg-stone-800 p-8 rounded-xl shadow-lg transition-colors duration-300"
+          >
+
+            <h2 class="text-2xl font-bold text-stone-900 dark:text-pink-300 mb-4">
+              Visit Us
+            </h2>
+
+            <p class="font-medium">
+              14 Valentine Rd
             </p>
+
+            <p class="mb-4">
+              Shreveport, LA 71109
+            </p>
+
+            <p class="text-sm">
+              <strong>Phone:</strong> (318) 222-4444
+            </p>
+
+            <p class="text-sm mt-1">
+              <strong>Pickup:</strong> Free at the studio.
+              Shipping in the U.S. can be set up after you buy.
+            </p>
+
           </article>
+
         </div>
       </section>
 
-      <!-- Chatbot section -->
-      <section id="chat" class="max-w-3xl mx-auto py-16 px-4">
-        <div class="bg-white rounded-2xl shadow-lg border border-stone-200">
+      <!-- Chat section -->
+      <section
+        id="chat"
+        class="max-w-3xl mx-auto py-16 px-4"
+      >
+
+        <div class="bg-white dark:bg-stone-800 rounded-2xl shadow-lg border border-stone-200 dark:border-stone-700 transition-colors duration-300">
+
+          <!-- Chat header -->
           <div class="bg-stone-900 text-stone-200 px-6 py-4 rounded-t-2xl">
-            <h2 class="text-lg font-bold text-pink-300">Ask our Shop Assistant</h2>
+
+            <h2 class="text-lg font-bold text-pink-300">
+              Ask our Shop Assistant
+            </h2>
+
             <p class="text-sm text-stone-400">
               Ask about our desserts, prices, hours, or location.
             </p>
+
           </div>
 
           <div class="p-6">
-            <!-- Chat messages are added here by script.js -->
-            <div id="messages" class="space-y-3 mb-4"></div>
 
-            <!-- Shows loading or error status -->
-            <div id="status"></div>
+            <!-- Chat messages -->
+            <div
+              id="messages"
+              class="space-y-3 mb-4"
+            ></div>
 
-            <!-- Question input and Ask button -->
-            <div class="flex gap-3">
+            <!-- Status Message -->
+            <div
+              id="status"
+              class="text-sm text-stone-600 dark:text-stone-300 mb-3"
+            ></div>
+
+            <!-- Question Input -->
+            <div class="flex flex-wrap gap-3">
+
               <input
                 type="text"
                 id="question"
                 placeholder="Do you have cupcakes?"
-                class="flex-1 rounded-lg border border-stone-300 px-4 py-2.5 text-sm"
+                class="flex-1 min-w-0 rounded-lg border border-stone-300 dark:border-stone-600 bg-white dark:bg-stone-700 text-stone-900 dark:text-white placeholder-stone-400 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-400"
               />
 
               <button
                 id="ask-btn"
-                class="bg-pink-400 text-stone-800 rounded-lg hover:bg-pink-200 p-5"
+                type="button"
+                class="bg-pink-400 text-stone-900 rounded-lg hover:bg-pink-200 px-6 py-3 font-medium"
               >
                 Ask Us
               </button>
+
             </div>
 
-            <!-- Challenge H - Quick action buttons -->
-            <p class="mt-4 mb-4 font-bold text-stone-600">Try asking:</p>
+            <!-- Challenge H -->
+            <p class="mt-4 mb-4 font-bold text-stone-600 dark:text-stone-300">
+              Try asking:
+            </p>
+
             <div class="flex flex-wrap gap-3">
-              <button id="hours-quick" class="bg-pink-300 px-4 py-1 rounded-lg hover:bg-pink-200">What are your hours?</button>
-              <button id="location-quick" class="bg-pink-300 px-4 py-1 rounded-lg hover:bg-pink-200">Where are you located?</button>
-              <button id="size-quick" class="bg-pink-300 px-4 py-1 rounded-lg hover:bg-pink-200">Can you give me a list of the desert options you have ?</button>
+
+              <button
+                id="hours-quick"
+                type="button"
+                class="bg-pink-300 text-stone-900 px-4 py-2 rounded-lg hover:bg-pink-200"
+              >
+                What are your hours?
+              </button>
+
+              <button
+                id="location-quick"
+                type="button"
+                class="bg-pink-300 text-stone-900 px-4 py-2 rounded-lg hover:bg-pink-200"
+              >
+                Where are you located?
+              </button>
+
+              <button
+                id="size-quick"
+                type="button"
+                class="bg-pink-300 text-stone-900 px-4 py-2 rounded-lg hover:bg-pink-200"
+              >
+                What desserts do you offer?
+              </button>
+
             </div>
+
           </div>
         </div>
       </section>
+
     </main>
 
-    <!-- Footer -->
+    
     <footer class="bg-stone-900 text-stone-400 text-center py-6 text-sm">
-      <p>Bluebonnet Art Studio · Paintings by Tony · Level 2 capstone demo</p>
+
+      <p>
+        Dreamy CO · Hand-Crafted Desserts · BabySodaCodex Capstone
+      </p>
+
     </footer>
 
-    <!-- Chatbot JavaScript -->
+    
     <script src="script.js"></script>
+
   </body>
 </html>
