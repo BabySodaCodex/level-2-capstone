@@ -4,24 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tony's Art Studio</title>
+    <!-- Tailwind CSS loaded from a CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
   </head>
   <body class="bg-stone-200 text-stone-800">
+    
+    <!-- Sticky header with site name and navigation links -->
     <header class="sticky top-0 bg-stone-700 text-stone-100 px-4 py-4">
       <nav class="flex flex-wrap justify-between items-center gap-3">
-        <a href="#" class="text-xl font-bold text-teal-300"
-          >Tony's Art Studio</a
+        <a href="#" class="text-xl font-bold text-pink-300"
+          >Dreamy Dessert Shop</a
         >
         <ul class="flex gap-6 text-sm font-medium">
           <li>
-            <a href="#paintings" class="hover:text-teal-300">Paintings</a>
+            <a href="#desserts" class="hover:text-teal-300">Desserts</a>
           </li>
-          <li><a href="#hours" class="hover:text-teal-300">Hours</a></li>
-          <li><a href="#location" class="hover:text-teal-300">Location</a></li>
+          <li><a href="#hours" class="hover:text-pink-300">Hours</a></li>
+          <li><a href="#location" class="hover:text-pink-300">Location</a></li>
           <li>
             <a
               href="#chat"
-              class="bg-teal-600 px-4 py-1 rounded-md hover:bg-teal-500"
+              class="bg-pink-400 px-4 py-1 rounded-md hover:bg-pink-100"
               >Ask Us</a
             >
           </li>
@@ -32,103 +35,34 @@
       <!-- Hero Section -->
       <section class="bg-stone-800 text-stone-100 py-20 px-4">
         <div class="text-center">
-          <p class="text-teal-300 uppercase">
-            Original paintings and classes in Baton Rouge
+          <p class="text-pink-400 uppercase">
+            Dreamy Desserts made daily in shop
           </p>
-          <h1 class="text-4xl md:text-5xl">
-            Take home a painting, or learn to paint one.
+          <h1 class="text-4xl md:text-5xl mb-8">
+            What is your Dream?
           </h1>
-          <p class="text-stone-300 mb-8">
-            Hand-painted oil paintings for sale, and small painting classes for
-            beginners and kids.
+          <p class="text-stone-300 mb-10">
+            Hand-crafted premium Desserts.
           </p>
           <a
-            href="#paintings"
-            class="bg-teal-600 px-6 py-3 rounded-md hover:bg-teal-500"
-            >See the paintings</a
+            href="#desserts"
+            class="bg-pink-400 px-6 py-3 rounded-md hover:bg-pink-500"
+            >Choose your Dream</a
           >
         </div>
       </section>
 
-      <!-- Painting section -->
-      <section id="paintings" class="mx-auto max-w-6xl py-16 px-4">
-        <h2 class="text-3xl">Original Paintings</h2>
+      <!-- Painting section - w/4 cards -->
+      <section id="desserts" class="mx-auto max-w-6xl py-16 px-4">
+        <h2 class="text-3xl">Dreamy Desserts</h2>
         <p class="text-stone-600 mt-2 mb-8">
-          Oil on canvas, painted by hand and signed. One of each, never
-          reprinted.
+         Heavenly desserts crafted in our shop daily. 
         </p>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Card 1 -->
-          <article
-            class="bg-white rounded-xl shadow-md border border-stone-300 p-4"
-          >
-            <img
-              src="images/snowy-owl.jpg"
-              alt="Painting: Snowy Owl and the Falls"
-              class="w-full h-64 rounded-lg object-cover mb-4"
-            />
-            <p class="text-sm font-bold text-teal-700">Large about 24x30</p>
-            <h3>Snowy Owl &amp; the Falls</h3>
-            <p class="text-sm text-stone-600 mt-2">
-              A white owl watches a waterfall beside an old brick town.
-            </p>
-            <p class="text-lg mt-2">$100</p>
-          </article>
-
-          <!-- Card 2 -->
-          <article
-            class="bg-white rounded-xl shadow-md border border-stone-300 p-4"
-          >
-            <img
-              src="images/winter-cabin.jpg"
-              alt="Painting: Winter Cabin Ride"
-              class="w-full h-64 rounded-lg object-cover mb-4"
-            />
-            <p class="text-sm font-bold text-teal-700">
-              Medium · about 16×20 in
-            </p>
-            <h3>Winter Cabin Ride</h3>
-            <p class="text-sm text-stone-600 mt-2">
-              A motorcycle parked in the snow outside a log cabin.
-            </p>
-            <p class="text-lg mt-2">$75</p>
-          </article>
-
-          <!-- Card 3 -->
-          <article
-            class="bg-white rounded-xl shadow-md border border-stone-300 p-4"
-          >
-            <img
-              src="images/lambs-roses.jpg"
-              alt="Painting: Lambs in the Roses"
-              class="w-full h-64 rounded-lg object-cover mb-4"
-            />
-            <p class="text-sm font-bold text-teal-700">Small · about 8×10 in</p>
-            <h3>Lambs in the Roses</h3>
-            <p class="text-sm text-stone-600 mt-2">
-              Two curly lambs peek out from big red roses.
-            </p>
-            <p class="text-lg mt-2">$35</p>
-          </article>
-
-          <!-- Card 4 -->
-          <article
-            class="bg-white rounded-xl shadow-md border border-stone-300 p-4"
-          >
-            <img
-              src="images/fire-engine.jpg"
-              alt="Painting: Old Fire Engine"
-              class="w-full h-64 rounded-lg object-cover mb-4"
-            />
-            <p class="text-sm font-bold text-teal-700">Small · about 8×10 in</p>
-            <h3>Old Fire Engine</h3>
-            <p class="text-sm text-stone-600 mt-2">
-              A vintage fire engine, a red hydrant and a little flag.
-            </p>
-            <p class="text-lg mt-2">$45</p>
-          </article>
-        </div>
+        <div
+          id="product-grid"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        ></div>
       </section>
 
       <!-- Hours & location -->
@@ -138,18 +72,17 @@
           <article id="hours" class="bg-white p-8 rounded-xl shadow-lg">
             <h2 class="text-2xl font-bold text-stone-900 mb-4">Studio Hours</h2>
             <ul>
-              <li>Tuesday to Friday: <strong>12:00 PM to 8:00 PM</strong></li>
-              <li>Saturday: <strong>9:00 AM to 4:00 PM</strong></li>
-              <li>Sunday and Monday: <strong>Closed</strong></li>
+              <li>Monday to Friday: <strong>7:00 AM to 4:00 PM</strong></li>  
+              <li>Sunday <strong>Closed</strong></li>
             </ul>
           </article>
 
           <!-- Location -->
           <article id="location" class="bg-white p-8 rounded-xl shadow-lg">
             <h2 class="text-2xl font-bold text-stone-900 mb-4">Visit US</h2>
-            <p class="font-medium">2150 Government Street</p>
-            <p class="mb-4">Baton Rouge, LA 70806</p>
-            <p class="text-sm"><strong>Phone:</strong> (225) 555-0172</p>
+            <p class="font-medium">14 Valentine rd</p>
+            <p class="mb-4">Shreveport, LA 71109</p>
+            <p class="text-sm"><strong>Phone:</strong> (318) 222-4444</p>
             <p class="text-sm mt-1">
               <strong>Pickup:</strong> free at the studio. Shipping in the U.S.
               can be set up after you buy.
@@ -158,38 +91,58 @@
         </div>
       </section>
 
+      <!-- Chatbot section -->
       <section id="chat" class="max-w-3xl mx-auto py-16 px-4">
         <div class="bg-white rounded-2xl shadow-lg border border-stone-200">
           <div class="bg-stone-900 text-stone-200 px-6 py-4 rounded-t-2xl">
-            <h2 class="text-lg font-bold text-teal-300">Ask our AI helper</h2>
+            <h2 class="text-lg font-bold text-pink-300">Ask our Shop Assistant</h2>
             <p class="text-sm text-stone-400">
-              Ask about our paintings, classes, prices, hours, or location.
+              Ask about our desserts, prices, hours, or location.
             </p>
           </div>
 
           <div class="p-6">
-            <div id="messages"></div>
+            <!-- Chat messages are added here by script.js -->
+            <div id="messages" class="space-y-3 mb-4"></div>
+
+            <!-- Shows loading or error status -->
             <div id="status"></div>
 
+            <!-- Question input and Ask button -->
             <div class="flex gap-3">
               <input
                 type="text"
                 id="question"
-                placeholder="How much is the owl painting?"
+                placeholder="Do you have cupcakes?"
                 class="flex-1 rounded-lg border border-stone-300 px-4 py-2.5 text-sm"
               />
 
-              <button id="ask-btn" class="bg-teal-600 text-white rounded-lg hover:bg-teal-500 p-5">Ask Us</button>
+              <button
+                id="ask-btn"
+                class="bg-pink-400 text-stone-800 rounded-lg hover:bg-pink-200 p-5"
+              >
+                Ask Us
+              </button>
+            </div>
+
+            <!-- Challenge H - Quick action buttons -->
+            <p class="mt-4 mb-4 font-bold text-stone-600">Try asking:</p>
+            <div class="flex flex-wrap gap-3">
+              <button id="hours-quick" class="bg-pink-300 px-4 py-1 rounded-lg hover:bg-pink-200">What are your hours?</button>
+              <button id="location-quick" class="bg-pink-300 px-4 py-1 rounded-lg hover:bg-pink-200">Where are you located?</button>
+              <button id="size-quick" class="bg-pink-300 px-4 py-1 rounded-lg hover:bg-pink-200">Can you give me a list of the desert options you have ?</button>
             </div>
           </div>
         </div>
       </section>
     </main>
 
+    <!-- Footer -->
     <footer class="bg-stone-900 text-stone-400 text-center py-6 text-sm">
       <p>Bluebonnet Art Studio · Paintings by Tony · Level 2 capstone demo</p>
     </footer>
 
+    <!-- Chatbot JavaScript -->
     <script src="script.js"></script>
   </body>
 </html>
